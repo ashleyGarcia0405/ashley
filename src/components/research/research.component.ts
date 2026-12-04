@@ -112,7 +112,7 @@ export class ResearchComponent {
         {
           title: 'Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet',
           url: 'https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html',
-          reflection: 'The feature steering results are the part to come back to.'
+          reflection: ''
         },
         {
           title: 'Toy Models of Superposition - Elhage et al.',
@@ -144,7 +144,7 @@ export class ResearchComponent {
     },
     {
       date: 'Sep 2, 2026',
-      content: 'RAND\'s rebuttal to the Superintelligence Strategy paper\'s MAIM concept (Mutual Assured AI Malfunction), an AI analog to nuclear MAD where a state\'s bid for AI dominance gets preventively sabotaged by rivals. RAND\'s sharpest point: MAD worked because neither side could execute a first strike and survive retaliation, that mutual helplessness was the whole point. MAIM requires the opposite, the actual capability to locate and disable a rival\'s AI program, which makes it a first-strike incentive. Also unconvinced states could ever agree on what counts as \'aggressive dominance\' cleanly enough to justify striking, unlike \'a nuke launched.\'',
+      content: 'RAND\'s rebuttal to the Superintelligence Strategy paper\'s MAIM concept (Mutual Assured AI Malfunction), an AI analog to nuclear MAD where a state\'s bid for AI dominance gets preventively sabotaged by rivals. MAD worked because neither side could execute a first strike and survive retaliation, that mutual helplessness was the whole point. MAIM requires the opposite, the actual capability to locate and disable a rival\'s AI program, which makes it a first-strike incentive. Also unconvinced states could ever agree on what counts as \'aggressive dominance\' cleanly enough to justify striking, unlike \'a nuke launched.\'',
       reading: [
         {
           title: 'Seeking Stability in the Competition for AI Advantage - RAND',
